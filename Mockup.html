@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>BEADVICES</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #0a2540;
+        }
+
+
+        header {
+            background-color: #0a2540;
+            padding: 15px 40px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #ffd43b;
+        }
+
+        .logo span {
+            color: #fff;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 14px;
+        }
+
+
+        .hero {
+            background: #fff;
+            padding: 60px 40px;
+            background-image: url("https://media.gettyimages.com/id/1855469405/video/office-empty-and-boardroom-with-windows-for-business-workplace-and-meeting-room-in-modern.jpg?s=640x640&k=20&c=W9x7qrr-11MNuXFEDW6Df3hQK2VAmCjTbGAkGZftlxY=");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+
+
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 span {
+            color: #f4c430;
+        }
+
+        .hero-text p {
+            font-size: 15px;
+            color: white;
+            margin-bottom: 30px;
+            max-width: 480px;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            padding: 12px 22px;
+            margin-right: 10px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background-color: #0a2540;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            border: 2px solid #0a2540;
+            color: #0a2540;
+        }
+
+        .hero-image {
+            flex: 1;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: px;
+            width: 300px;
+            /* adjust size */
+            height: auto;
+            margin-left: 300px;
+        }
+
+
+        .features {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-box {
+            background-color: #163a5f;
+            color: #fff;
+            padding: 30px;
+            border-radius: 6px;
+        }
+
+        .feature-box h3 {
+            color: #f4c430;
+            margin-bottom: 10px;
+        }
+
+        .feature-box p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .menu a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            text-transform: uppercase;
+
+        }
+
+        .menu a:hover {
+            color: #f4b41a;
+        }
+
+        .bottomp {
+            margin-left: 100px;
+
+        }
+
+        .bottomp .header2 {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .bottomp .paragraph {
+            font-weight: bold;
+        }
+
+        .hero-1image {
+            flex: 1;
+        }
+
+        .hero-1image img {
+            width: 20%;
+            /* adjust size */
+            height: 75%;
+            position: absolute;
+            bottom: -800px;
+            right: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav">
+            <div class="logo">BE<span>ADVICES</span></div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>THE <span>EXPERT</span> GROWE<br>FINANCIAL ADVICE</h1>
+                <p>
+                    Lorem ipsum dolor sit amet, ligula magna at etiam aliquet venenatis.
+                    Vitae sit felis donec, suscipit tortor et sapien.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary">GET STARTED NOW</a>
+                    <a href="#" class="btn-secondary">LEARN MORE</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://www.shutterstock.com/image-photo/nuremberg-germany-august-9-2024-600nw-2516622489.jpg">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-box">
+            <h3>We Innovate</h3>
+            <p>
+                We believe that specialization is the key element to the success.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Performance</h3>
+            <p>
+                We believe that specialization is the key element to the success.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3>A Full Service</h3>
+            <p>
+                We believe that specialization is the key element to the success.
+            </p>
+        </div>
+
+
+    </section>
+
+    <div class="bottomp">
+        <div class="header2">
+
+            <br>
+            <br>
+            <h2>We have 15 years experience & <br> we provide best solutions and <br> grow your business </h2>
+
+
+
+        </div>
+    </div>
+    <div class="paragraph">
+    </div>
+    <section>
+
+        <div class="bottomp">
+            <p> Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex <br>
+                sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis <br>
+                convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla<br>
+                lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc<br>
+                posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent<br>
+                per conubia nostra inceptos himenaeos..</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex <br>
+                sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis <br>
+                convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla<br>
+                lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc<br>
+                posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent<br>
+                per conubia nostra inceptos himenaeos..</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex <br>
+                sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis <br>
+                convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla<br>
+                lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc<br>
+                posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent<br>
+                per conubia nostra inceptos himenaeos..</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex <br>
+                sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis <br>
+                convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla<br>
+                lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc<br>
+                posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent<br>
+                per conubia nostra inceptos himenaeos..</p>
+            <div class="hero-1image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCC2EBbwZVonfGZroYFVo_hb-1pB7Cch3ibw&s"
+                    alt="">
+            </div>
+    </section>
+    </div>
+    </div>
+
+</body>
+
+</html>
