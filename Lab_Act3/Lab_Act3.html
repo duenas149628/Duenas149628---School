@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BEADADVICES</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset body margins and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .hero-section {
+    background-image: url("https://www.pixelstalk.net/wp-content/uploads/2016/07/Download-Free-Pictures-3840x2160.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;   /* VERY IMPORTANT */
+}
+
+
+        /* Header Section */
+        .header {
+            width: 100%;
+            background-color: rgb(13, 6, 78);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+        }
+        .header h2,h1 span{
+            color: #f9c922;
+        }
+
+        .header .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .header .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .header .buttons button {
+            background-color: #0d064e;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .header .buttons button:hover {
+            background-color: #0d064e;
+            color: #fff;
+        }
+
+        /* Main Section */
+        .main-content {
+                margin-top: 120px;
+            text-align: left; /* Align text to the left */
+            padding: 60px 20px; /* Padding around the content */
+            max-width: 1200px;
+            background-color: rgba(248, 247, 247, 0);
+            border-radius: 12px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #0d064e;
+        }
+        .main-content p {
+            font-size: 20px;
+            color: #0d064e;
+            margin: 20px 0;
+        }
+
+        .main-content .btn-primary {
+            background-color: #0d064e;
+            color: #ffffff;
+            border: none;
+            padding: 25px 45px;
+            border-radius: 5px;
+            text-transform: uppercase;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .main-content .btn-primary:hover {
+            background-color: #0d064e;
+            color: #fff;
+        }
+
+        /* Services Section */
+        .services {
+            display: flex;
+            justify-content: space-around;
+            margin: 50px 0;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .service-card {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            width: 30%;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .service-card h3 {
+            color: #f9c922;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .service-card .btn-service {
+            padding: 10px 20px;
+            background-color: #0d064e;
+            color: #f8f8f8;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .service-card .btn-service:hover {
+            background-color: #0d064e;
+            color: #fff;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <div class="header">
+        <div class="text">
+            <h2><span>BE</span>ADADVICES </h2>
+        </div>
+        <div class="buttons">
+            <button onclick="alert('You clicked the Home button!')">HOME</button>
+            <button onclick="alert('You clicked the About button!')">ABOUT</button>
+            <button onclick="alert('You clicked the Services button!')">SERVICES</button>
+            <button onclick="alert('You clicked the Portfolio button!')">PORTFOLIO</button>
+            <button onclick="alert('You clicked the News button!')">NEWS</button>
+            <button onclick="alert('You clicked the Contact button!')">CONTACT</button>
+        </div>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="hero-section"></div>
+    <div class="main-content">
+        <div class="text"></div>
+        <h1>THE <span>EXPERT</span> GROW</h1>
+        <h1>FINANCIAL ADVICE</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+
+        <button class="btn-primary">Get Started</button>
+        <button class="btn-primary">Learn More</button>
+    </div>
+
+    <div class="services">
+        <div class="service-card">
+            <h3>We Innovate</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+            <button class="btn-service">Learn More</button>
+        </div>
+        <div class="service-card">
+            <h3>Performance</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+            <button class="btn-service">Learn More</button>
+        </div>
+        <div class="service-card">
+            <h3>A Full Service</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+            <button class="btn-service">Learn More</button>
+        </div>
+    </div>
+</body>
+</html>

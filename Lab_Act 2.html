@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Josh Co. - Visual Design</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start; 
+            align-items: center;
+            min-height: 100vh; 
+            background-image: url('https://png.pngtree.com/background/20210711/original/pngtree-my-resume-background-material-picture-image_1117680.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        
+        .header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+            max-width: 1200px; 
+        }
+
+        .header .text {
+            max-width: 500px;
+        }
+
+        .header .text h1 {
+            font-family: 'Lora', serif;
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .header .text h2 {
+            font-family: 'Lora', serif;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .header .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1em;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        .image img {
+            width: 350px;
+            height: auto;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+        }
+
+        
+        .about {
+            margin-top: 50px;
+            padding: 40px;
+            background-image: url('https://w0.peakpx.com/wallpaper/902/968/HD-wallpaper-letters-retro-keys-watch-brown-vintage-clock-key.jpg');
+            background-size: cover;
+            background-position: center;
+            color: black;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            font-family: 'Roboto', sans-serif;
+            width: 100%;
+            max-width: 1200px; 
+        }
+
+        .about h3 {
+            font-family: 'Lora', serif;
+            font-weight: 700;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .about p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .about button {
+
+            color: #333;
+            padding: 12px 25px;
+            font-size: 1em;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .about button:hover {
+            background-color: #4CAF50;
+        }
+
+        
+        .image-gallery {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 50px;
+            width: 100%;
+            max-width: 1200px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .image-gallery .image-item {
+            text-align: center;
+            width: 30%;
+            max-width: 350px;
+            margin-bottom: 20px;
+        }
+
+        .image-gallery .image-item img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-gallery .image-item p {
+            margin-top: 10px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="header">
+        <div class="text">
+            <hr>
+            <h1>Josh Co.</h1>
+            <h2>Visual Design & Art Director</h2>
+            <p>Hi, I am Josh, focusing on creating emotional experiences.</p>
+            <hr>
+        </div>
+
+        <div class="buttons">
+            <hr>
+            <button onclick="alert('You clicked the Home button!')">Home</button>
+            <button onclick="alert('You clicked the About button!')">About</button>
+            <button onclick="alert('You clicked the Portfolio button!')">Portfolio</button>
+            <button onclick="alert('You clicked the Blog button!')">Blog</button>
+            <button onclick="alert('You clicked the Contact button!')">Contact</button>
+            <hr>
+        </div>
+    </div>
+
+
+    
+    <div class="image">
+        <img src="ME.jpg" alt="My Photo">
+    </div>
+    
+    
+    <div class="about">
+        <h3>About Myself</h3>
+        <p>I’m a creative director based in New York, who loves clean, simple & unique design. I also enjoy crafting...</p>
+        <button onclick="alert('You clicked the Resume button!')">Download Resume</button>
+    </div>
+
+    
+    <div class="image-gallery">
+        <div class="image-item">
+            <p>Lorem Ipsum</p>
+            <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Image 1">
+            <p>In the image, a group of professionals gathers around a wooden table, engaged in a collaborative meeting. The diverse group, consisting of both men and women, is immersed in discussion while working with their laptops, tablets, and smartphones.</p>
+        </div>
+        <div class="image-item">
+            <p>Lorem Ipsum</p>
+            <img src="https://media.istockphoto.com/id/673442026/photo/design-office.jpg?s=612x612&w=0&k=20&c=_Xyud5o6WqwpsDrtS_e2Vd_FYlw-CRIJV6IoEgJy-Vs=" alt="Image 2">
+            <p>In this image, a focused individual sits at a desk in a modern office space, working intently on a computer. He wears a light blue shirt and glasses, his attention directed at the screen as he uses a mouse to navigate. In the background, a second person can be seen, also working, though slightly out of focus.</p>
+        </div>
+        <div class="image-item">
+            <p>Lorem Ipsum</p>
+            <img src="https://img.freepik.com/free-photo/group-people-working-out-business-plan-office_1303-15874.jpg?w=360" alt="Image 3">
+            <p>In this image, three colleagues are gathered around a laptop in a bright and cozy workspace, likely having a productive discussion. The two women, both wearing blue shirts, are attentively looking at the screen, while the man, dressed in a white shirt, gestures with one hand, possibly explaining something to his teammates.</
